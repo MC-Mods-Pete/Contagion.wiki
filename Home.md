@@ -6,16 +6,21 @@ When a Zombie hits you there is a chance that you get infected (default 80%). Ar
 ![infection](https://github.com/MC-Mods-Pete/Contagion/assets/170182225/13c136a4-4d23-45b4-ad7a-18fbe1b0e567)
 
 
+
 Killing a Zombie has a small change (5%) that Contagious Flesh gets dropped:
 ![contagious_flesh](https://github.com/MC-Mods-Pete/Contagion/assets/170182225/4ae1ac9c-3620-4b15-82d8-bec49fd7658f)
+
 
 
 Heating up the Contagious Flesh will give you Heated Zombie Flesh, which is not contagious anymore.
 ![heat_contagious_flesh](https://github.com/MC-Mods-Pete/Contagion/assets/170182225/875356b8-7992-4c88-baa9-0878e6ad13f2)
 
 
+
 When you combine the Heated Zombie Flesh with Gold Ingots you get Gold Streaked Zombie Flesh. Eating the gold streaked flesh resets the infection timer, but it does not cure you.
+
 ![streaked_contagious_flesh](https://github.com/MC-Mods-Pete/Contagion/assets/170182225/beb8bfc0-4915-4de0-9b86-849c5f9bd085)
+
 
 
 In the last step you brew yourself The Cure, combining the Gold Streaked Flesh with an awkward potion.
