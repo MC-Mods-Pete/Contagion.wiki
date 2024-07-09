@@ -7,6 +7,7 @@ When a Zombie hits you there is a chance that you get infected (default 80%). Ar
 
 
 Killing a Zombie has a small change (5%) that Contagious Flesh gets droped:
+![Contagious Flesh](https://imgur.com/4qypKDl)
 
 
 
