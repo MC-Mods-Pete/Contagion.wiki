@@ -1,4 +1,4 @@
-This Zombie Infection Mod adds the functionality that Zombies are able to give you a deadly infection.
+[https://imgur.com/4qypKDl](https://imgur.com/4qypKDl)This Zombie Infection Mod adds the functionality that Zombies are able to give you a deadly infection.
 
 When a Zombie hits you there is a chance that you get infected (default 80%). Armor will lower this chance by a value of up to 60 (with full Netherite). If the infection timer runs out you die instantly.
 
