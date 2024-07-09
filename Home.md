@@ -1,3 +1,5 @@
+
+![brew_cure_potion](https://github.com/MC-Mods-Pete/Contagion/assets/170182225/da24353e-4112-45de-9b28-067b6332f1cb)
 This Zombie Infection Mod adds the functionality that Zombies are able to give you a deadly infection.
 
 When a Zombie hits you there is a chance that you get infected (default 80%). Armor will lower this chance by a value of up to 60 (with full Netherite). If the infection timer runs out you die instantly.
